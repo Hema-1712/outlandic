@@ -1,0 +1,543 @@
+body{
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: medium;
+    background-color:palegoldenrod;
+    color:white;
+    
+   }
+.nav-item a:hover{
+    cursor:pointer;
+    background-color:beige;
+    color:black;
+    border-radius: 12px;
+    text-decoration-line: underline;
+    text-decoration-thickness: 5px;
+    text-decoration-color:wheat;
+    font-weight: bolder;
+}
+.nav-bar{
+  align-items: center;
+  text-align: center;
+  color: black;
+  font-weight: bolder;
+  font-size: 150px;
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+
+  
+
+ .manualCarousel {
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  aspect-ratio: 1000 / 500;
+  margin: 0 auto;
+  overflow: hidden;
+   transform: rotatey(360deg);
+  transition: 2s;
+}
+
+#manualCarousel .carousel-inner,
+#manualCarousel .carousel-item,
+#manualCarousel .carousel-item img {
+  width: 100%;
+  height: 100%;
+}
+
+#manualCarousel .carousel-item img {
+  object-fit: cover;
+}
+
+
+.card {
+  
+   width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  background-color:black;
+  color:white;
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+@keyframes PopIn{
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+}
+
+.card:hover {
+  transform: rotatex(360deg);
+  transition: 2s;
+  background-color:gainsboro;
+}
+
+
+.card-body {
+  text-align: center;
+  padding: 1rem;
+  
+}
+.card-title:hover
+{
+    cursor: pointer;
+    color:gainsboro;
+    font-weight: bolder;
+     transform: rotatex(360deg);
+  transition: 2s;
+}
+.card-text:hover
+{
+    cursor: pointer;
+    color:gainsboro;
+    font-weight: bolder;
+ transform: rotatex(360deg);
+  transition: 2s;
+}
+
+
+.card {
+  
+  margin: 20px auto;
+  width:auto;
+  border-radius: 15px;
+  background-color:black;
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+@keyframes PopIn{
+  to {
+    opacity: 1;
+    transform: scale(1);
+    
+  }
+
+  
+}
+
+.card-img-top {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card-title ,.card-text {
+  color:black;
+  
+}
+.col-md-3,.col-md-4, .col-md-6,.col-md-5,.col-md-7,.container,.container-fluid{
+  color: black;
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+@keyframes PopIn{
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.col-md-3 :hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}
+.col-md-4 :hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}.col-md-5 :hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}.col-md-6 :hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}
+.col-md-7 :hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}
+.container:hover{
+     font-weight: bolder;
+    color:cornflowerblue;
+     transform: rotatey(360deg);
+  transition: 2s;
+}
+
+.card {
+  overflow: hidden; /* prevents image animation flicker */
+}
+
+
+[data-aos="fade-left"],
+[data-aos="fade-right"],
+[data-aos="zoom-in"],
+[data-aos="zoom-out"] {
+  overflow: hidden !important;
+  backface-visibility: hidden;  /* Prevents GPU flicker */
+  transform: translate3d(0,0,0); /* Forces GPU rendering for smoother anims */
+}
+html, body {
+  overflow-x: hidden !important;   /* Prevent flickering on scroll */
+  width: 100% !important;
+}
+
+.footer {
+  color:white;
+background-color:chocolate; 
+ padding: 40px 0 20px;
+  margin-top: 10px;
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+@keyframes PopIn{
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  color:white;
+background-color:chocolate; 
+
+  padding: 0 20px;
+  max-width: auto;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.footer-content > div {
+  flex: 1 1 250px;
+  margin: 20px;
+}
+
+.footer-content h3 {
+  margin-bottom: 15px;
+  font-size: 30px;
+  color:white;
+}
+
+
+.footer-content a {
+  color:white;
+  font-size: 20px;
+  line-height: 1.6;
+  text-decoration: none;
+}
+
+.footer-content  a:hover {
+  color:gainsboro;
+  text-decoration: underline;
+  
+  font-weight: 900;
+ transform: rotatey(360deg);
+  transition: 2s;}
+
+.footer-links h3:hover {
+  color:gainsborol;
+  font-weight: bold;
+   transform: rotatey(360deg);
+  transition: 2s;
+}
+
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 5px;
+}
+.footer-bottom{
+  text-align: center;
+  padding-top: 20px;
+  font-size: 40px;
+  color:white;
+background-color:chocolate; 
+
+     opacity: 0;
+  transform: scale(0.8);
+  animation: PopIn 0.6s ease-out forwards;
+}
+
+@keyframes PopIn{
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+}
+.footer-bottom p{
+  font-size: medium;
+  color:white;
+}
+.icons{ 
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    width: 100%;
+    height: 100px;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+  }
+.footer-bottom p:hover{
+  color:gainsboro;
+  font-weight: 900;
+  
+ transform: rotatey(360deg);
+  transition: 2s;
+}
+.icons:hover{
+  color:gainsboro;
+  font-weight: 900;
+   transform: translateY(-5px);
+}
+
+
+
+
+
+@media (max-width: 768px) {
+   .body{
+    overflow: hidden;
+    
+  }
+  .hero-section {
+    min-height: 90vh; 
+    background-size: cover;
+  }
+   .signin-container {
+    padding: 30px 20px;
+    margin-bottom: 2.5rem;
+  }
+   .card {
+    width: auto;
+    margin: auto auto 2rem auto;
+    justify-content: center;
+    align-items: center;
+  }
+.card-img-top {
+     height: 300px;
+    width: 100%;
+  }
+
+
+  .card-title {
+    font-size: 1.2rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+
+
+  .courses-section .card {
+    margin-bottom: 1rem;
+  }
+   .testimonial-text {
+    font-size: 1rem;
+  }
+.footer-bottom {
+    padding: 15px;
+  }
+
+  .footer-bottom .icons a {
+    font-size: 15px;
+  }
+
+  .footer-bottom p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 480px) {
+   .body{
+    overflow: hidden;
+   }
+   .card {
+    width: auto;
+    margin: auto auto auto auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+.card-img-top {
+     height: 300px;
+    width: 100%;
+  }
+
+
+  .card-title {
+    font-size: 1.2rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+  }
+.card-img-top {
+    height: 180px;
+    width: 100%;
+  }
+  
+
+  .about-section p,
+  .courses-section .card p {
+    font-size: 0.95rem;
+  }
+
+.hero-section {
+    min-height: 90vh; 
+    background-size: cover;
+  }
+
+  .footer {
+    font-size: 0.5rem;
+  }
+  .footer-bottom .icons {
+    flex-direction: row;
+    gap: 5px;
+  }
+
+  .footer-bottom .icons a {
+    font-size: 8px;
+  }
+
+  .footer-bottom p {
+    font-size: 8px;
+  }
+}
+
+
+
+.accordion-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.accordion-item {
+  border: 2px solid #4b0fad;
+  border-radius: 10px;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background-color:gray;
+}
+
+.accordion-item:hover {
+  background-color: #fdf8ff;
+   transform: rotatex(360deg);
+  transition: 2s;
+}
+
+.accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: #ff6b00;
+  font-size: 1.1rem;
+}
+
+.accordion-body {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed gray;
+  color: #333;
+  font-size: 0.95rem;
+}
+.track-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.track-container input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.track-container button {
+  padding: 10px 20px;
+  background: black;
+  border: none;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.order-details {
+  margin-top: 30px;
+  text-align: left;
+}
+
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.step {
+  flex: 1;
+  padding: 10px;
+  margin: 0 5px;
+  border-radius: 5px;
+  background: #f0f0f0;
+  text-align: center;
+  font-weight: bold;
+}
+
+.step.active {
+  background:yellow;
+  color: white;
+}
+.gallery-img-wrapper img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-img-wrapper img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
